@@ -2,7 +2,7 @@
 
 [Участники проекта](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Участники-проекта)
 
-[Техническое задание]()
+[Техническое задание](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Техническое-задание)
 
 [Анализ рисков проекта]()
 
