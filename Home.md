@@ -6,7 +6,7 @@
 
 [Анализ рисков проекта](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Анализ-рисков)
 
-[Регламенты кодирования]()
+[Регламенты кодирования](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Регламенты-кодирования)
 
 ***
 
