@@ -10,7 +10,7 @@
 
 ***
 
-[Фичи (MoSCoW)]()
+[MoSCoW](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/MoSCoW)
 
 ***
 
