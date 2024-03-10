@@ -4,7 +4,7 @@
 
 [Техническое задание](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Техническое-задание)
 
-[Анализ рисков проекта]()
+[Анализ рисков проекта](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Анализ-рисков)
 
 [Регламенты кодирования]()
 
