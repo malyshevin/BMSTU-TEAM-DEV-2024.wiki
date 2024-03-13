@@ -12,6 +12,8 @@
 
 [MoSCoW](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/MoSCoW)
 
+[PERT](https://miro.com/app/board/uXjVNh2njUo=/?share_link_id=806329182863)
+
 ***
 
 [p3express]()
