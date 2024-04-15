@@ -10,6 +10,8 @@
 
 [The Twelve‐Factor App](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/The-Twelve‐Factor-App)
 
+[Документация к проекту](https://inmalyshev.github.io/BMSTU-TEAM-DEV-2024/index.html)
+
 ***
 
 [MoSCoW](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/MoSCoW)
