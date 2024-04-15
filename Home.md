@@ -8,6 +8,8 @@
 
 [Регламенты кодирования](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Регламенты-кодирования)
 
+[The Twelve‐Factor App](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/The-Twelve‐Factor-App)
+
 ***
 
 [MoSCoW](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/MoSCoW)
