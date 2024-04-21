@@ -12,6 +12,8 @@
 
 [Документация к проекту](https://inmalyshev.github.io/BMSTU-TEAM-DEV-2024/index.html)
 
+[Разбор ошибок в оформлении тикетов](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/Разбор-ошибок-в-оформлении-тикетов)
+
 ***
 
 [MoSCoW](https://github.com/INMalyshev/BMSTU-TEAM-DEV-2024/wiki/MoSCoW)
